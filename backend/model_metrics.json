@@ -1,0 +1,20 @@
+{
+  "test_accuracy": 91.11,
+  "precision": 93.27,
+  "recall": 88.49,
+  "f1_score": 90.82,
+  "auc_roc": 0.9684,
+  "confusion_matrix": [
+    [
+      2052,
+      138
+    ],
+    [
+      249,
+      1914
+    ]
+  ],
+  "best_val_acc": 89.91,
+  "total_params": 2552322,
+  "trainable_params": 1534530
+}
